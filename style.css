@@ -1,0 +1,102 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #f0f2f5;
+    color: #1c1e21;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    width: 100%;
+    max-width: 500px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+h1 { color: #2d3436; font-size: 1.8rem; margin-bottom: 5px; }
+header p { color: #636e72; font-size: 0.9rem; }
+
+.upload-section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.custom-file-upload {
+    border: 2px dashed #dfe6e9;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.custom-file-upload:hover { border-color: #0984e3; background: #f1f9ff; }
+input[type="file"] { display: none; }
+
+button {
+    padding: 12px;
+    background-color: #0984e3;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover { background-color: #074b83; transform: translateY(-1px); }
+
+#imagePreview {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    object-fit: cover;
+    max-height: 250px;
+}
+
+.nutrition-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.n-card {
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #f1f2f6;
+}
+
+.n-card.calories { 
+    grid-column: span 2; 
+    background: linear-gradient(135deg, #ff7675, #d63031);
+    color: white;
+}
+
+.n-card.calories .n-label { color: rgba(255,255,255,0.8); }
+.n-card.calories .n-value { color: white; font-size: 2rem; }
+
+.n-card.mass { background: #f1f2f6; }
+.n-card.protein { background: #e3fcef; border-left: 4px solid #00b894; }
+.n-card.fat { background: #fff9db; border-left: 4px solid #fdcb6e; }
+.n-card.carb { background: #e1f5fe; border-left: 4px solid #0984e3; }
+
+.n-value { display: block; font-size: 1.2rem; font-weight: 800; margin-bottom: 4px; }
+.n-label { font-size: 0.75rem; text-transform: uppercase; font-weight: 600; color: #636e72; }

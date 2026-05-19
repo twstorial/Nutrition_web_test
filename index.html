@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nutrition AI Predictor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI Nutrition Scanner</h1>
+            <p>Phân tích thành phần dinh dưỡng từ hình ảnh</p>
+        </header>
+        
+        <div class="upload-section">
+            <label for="imageInput" class="custom-file-upload">
+                Chọn hình ảnh món ăn
+            </label>
+            <input type="file" id="imageInput" accept="image/*">
+            <button id="sendBtn">Dự đoán ngay</button>
+        </div>
+
+        <div class="preview-container">
+            <img id="imagePreview" src="#" alt="Xem trước" style="display:none;">
+        </div>
+
+        <div class="result-container">
+            <h3>Kết quả phân tích:</h3>
+            <div id="nutritionResult" class="nutrition-grid">
+                <p class="placeholder">Vui lòng tải ảnh lên để xem chỉ số...</p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
